@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 220" width="780" height="220">
+  <defs>
+    <clipPath id="clip-b-lk-light"><path d="M 30.49 94.54 L 121.79 70.16 C 148.93 63.25, 170.53 58.82, 186.19 55.41 C 204.71 51.10, 215.69 45.77, 221.96 34.70 A 4.25 4.25 0 0 1 229.34 38.88 C 224.14 55.68, 210.87 63.92, 192.07 69.14 C 176.66 73.41, 162.98 76.48, 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55 L 26.66 101.31 A 5.50 5.50 0 0 1 30.49 94.54 Z"/></clipPath>
+    <clipPath id="clip-h-lk-light"><path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z"/></clipPath>
+
+    <filter id="fb-drop-lk-light" filterUnits="userSpaceOnUse" x="-30" y="-30" width="316" height="316">
+      <feGaussianBlur stdDeviation="6.0"/>
+    </filter>
+    <filter id="fb-ao-lk-light" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <filter id="fb-hollow-lk-light" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="3.4"/>
+    </filter>
+    <filter id="fb-rim-wide-lk-light" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="5.2"/>
+    </filter>
+    <filter id="fb-rim-tight-lk-light" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="1.3"/>
+    </filter>
+    <filter id="fb-bevel-lk-light" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="4.4"/>
+    </filter>
+    <filter id="fb-edge-lk-light" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+
+    <!-- Blade smoothstep metallic gradients -->
+    <linearGradient id="bg-len-lk-light" x1="28.7" y1="116.3" x2="229.6" y2="39.8" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#0E2327"/>
+      <stop offset="6.2%" stop-color="#10272B"/>
+      <stop offset="12.5%" stop-color="#143034"/>
+      <stop offset="18.8%" stop-color="#18383E"/>
+      <stop offset="25.0%" stop-color="#1A3C42"/>
+      <stop offset="32.8%" stop-color="#1C3F45"/>
+      <stop offset="40.5%" stop-color="#20464D"/>
+      <stop offset="48.2%" stop-color="#234D55"/>
+      <stop offset="56.0%" stop-color="#255058"/>
+      <stop offset="62.5%" stop-color="#234C54"/>
+      <stop offset="69.0%" stop-color="#1E444A"/>
+      <stop offset="75.5%" stop-color="#1A3B41"/>
+      <stop offset="82.0%" stop-color="#18373D"/>
+      <stop offset="86.5%" stop-color="#17343A"/>
+      <stop offset="91.0%" stop-color="#142E34"/>
+      <stop offset="95.5%" stop-color="#10292D"/>
+      <stop offset="100.0%" stop-color="#0F262A"/>
+    </linearGradient>
+    <linearGradient id="bg-cross-lk-light" x1="71.3" y1="82.7" x2="83.1" y2="125.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#5B8D96" stop-opacity="0.280"/>
+      <stop offset="5.5%" stop-color="#51818A" stop-opacity="0.243"/>
+      <stop offset="11.0%" stop-color="#3C666E" stop-opacity="0.160"/>
+      <stop offset="16.5%" stop-color="#264B52" stop-opacity="0.078"/>
+      <stop offset="22.0%" stop-color="#1C3F46" stop-opacity="0.040"/>
+      <stop offset="30.0%" stop-color="#19393F" stop-opacity="0.062"/>
+      <stop offset="38.0%" stop-color="#122B30" stop-opacity="0.110"/>
+      <stop offset="46.0%" stop-color="#0B1D21" stop-opacity="0.158"/>
+      <stop offset="54.0%" stop-color="#08171A" stop-opacity="0.180"/>
+      <stop offset="62.5%" stop-color="#14292D" stop-opacity="0.193"/>
+      <stop offset="71.0%" stop-color="#305056" stop-opacity="0.220"/>
+      <stop offset="79.5%" stop-color="#4C787F" stop-opacity="0.247"/>
+      <stop offset="88.0%" stop-color="#588A92" stop-opacity="0.260"/>
+      <stop offset="91.0%" stop-color="#4B777E" stop-opacity="0.263"/>
+      <stop offset="94.0%" stop-color="#2E4D52" stop-opacity="0.270"/>
+      <stop offset="97.0%" stop-color="#122327" stop-opacity="0.277"/>
+      <stop offset="100.0%" stop-color="#051013" stop-opacity="0.280"/>
+    </linearGradient>
+
+    <!-- Handle longitudinal + CURVE-FOLLOWING concentric radial volume gradients -->
+    <linearGradient id="hg-main-lk-light" x1="198.0" y1="49.2" x2="68.3" y2="222.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#23BCB5"/>
+      <stop offset="9.0%" stop-color="#21B5B0"/>
+      <stop offset="18.0%" stop-color="#1DA7A4"/>
+      <stop offset="27.0%" stop-color="#199997"/>
+      <stop offset="36.0%" stop-color="#179292"/>
+      <stop offset="45.0%" stop-color="#168D8D"/>
+      <stop offset="54.0%" stop-color="#148283"/>
+      <stop offset="63.0%" stop-color="#117779"/>
+      <stop offset="72.0%" stop-color="#107274"/>
+      <stop offset="79.0%" stop-color="#0F6E70"/>
+      <stop offset="86.0%" stop-color="#0D6467"/>
+      <stop offset="93.0%" stop-color="#0B5A5E"/>
+      <stop offset="100.0%" stop-color="#0A565A"/>
+    </linearGradient>
+    <radialGradient id="hg-vol-lk-light" cx="-22.82" cy="8.42" r="241.42" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#8AF4EF" stop-opacity="0.140"/>
+      <stop offset="27.9%" stop-color="#8AF4EF" stop-opacity="0.145"/>
+      <stop offset="55.8%" stop-color="#8AF4EF" stop-opacity="0.155"/>
+      <stop offset="83.8%" stop-color="#8AF4EF" stop-opacity="0.160"/>
+      <stop offset="84.6%" stop-color="#74ECE6" stop-opacity="0.129"/>
+      <stop offset="85.4%" stop-color="#4ADCD7" stop-opacity="0.071"/>
+      <stop offset="86.2%" stop-color="#34D4CE" stop-opacity="0.040"/>
+      <stop offset="88.0%" stop-color="#2ABAB6" stop-opacity="0.030"/>
+      <stop offset="89.8%" stop-color="#198A8A" stop-opacity="0.010"/>
+      <stop offset="91.5%" stop-color="#0F7072" stop-opacity="0.000"/>
+      <stop offset="93.3%" stop-color="#0D6164" stop-opacity="0.036"/>
+      <stop offset="95.0%" stop-color="#08474A" stop-opacity="0.104"/>
+      <stop offset="96.7%" stop-color="#06383C" stop-opacity="0.140"/>
+      <stop offset="97.8%" stop-color="#053539" stop-opacity="0.213"/>
+      <stop offset="98.9%" stop-color="#052E32" stop-opacity="0.347"/>
+      <stop offset="100.0%" stop-color="#042B2F" stop-opacity="0.420"/>
+    </radialGradient>
+    <linearGradient id="hg-rim-w-lk-light" x1="198.0" y1="49.2" x2="68.3" y2="222.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#38D6D0" stop-opacity="0.160"/>
+      <stop offset="7.3%" stop-color="#52DFD9" stop-opacity="0.305"/>
+      <stop offset="14.7%" stop-color="#84EFEB" stop-opacity="0.575"/>
+      <stop offset="22.0%" stop-color="#9EF8F4" stop-opacity="0.720"/>
+      <stop offset="37.3%" stop-color="#98F6F2" stop-opacity="0.689"/>
+      <stop offset="52.7%" stop-color="#8EF2ED" stop-opacity="0.631"/>
+      <stop offset="68.0%" stop-color="#88F0EB" stop-opacity="0.600"/>
+      <stop offset="74.7%" stop-color="#73E9E4" stop-opacity="0.491"/>
+      <stop offset="81.3%" stop-color="#4DDDD7" stop-opacity="0.289"/>
+      <stop offset="88.0%" stop-color="#38D6D0" stop-opacity="0.180"/>
+      <stop offset="92.0%" stop-color="#30C5C0" stop-opacity="0.133"/>
+      <stop offset="96.0%" stop-color="#22A7A4" stop-opacity="0.047"/>
+      <stop offset="100.0%" stop-color="#1A9694" stop-opacity="0.000"/>
+    </linearGradient>
+    <linearGradient id="hg-rim-t-lk-light" x1="198.0" y1="49.2" x2="68.3" y2="222.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#8EF4EF" stop-opacity="0.220"/>
+      <stop offset="6.7%" stop-color="#99F6F1" stop-opacity="0.370"/>
+      <stop offset="13.3%" stop-color="#ADF9F6" stop-opacity="0.650"/>
+      <stop offset="20.0%" stop-color="#B8FBF8" stop-opacity="0.800"/>
+      <stop offset="35.3%" stop-color="#B1FAF6" stop-opacity="0.759"/>
+      <stop offset="50.7%" stop-color="#A5F7F4" stop-opacity="0.681"/>
+      <stop offset="66.0%" stop-color="#9EF6F2" stop-opacity="0.640"/>
+      <stop offset="73.3%" stop-color="#8DF0EC" stop-opacity="0.521"/>
+      <stop offset="80.7%" stop-color="#6DE6E0" stop-opacity="0.299"/>
+      <stop offset="88.0%" stop-color="#5CE0DA" stop-opacity="0.180"/>
+      <stop offset="92.0%" stop-color="#4CCFCA" stop-opacity="0.133"/>
+      <stop offset="96.0%" stop-color="#2EAFAB" stop-opacity="0.047"/>
+      <stop offset="100.0%" stop-color="#1E9E9B" stop-opacity="0.000"/>
+    </linearGradient>
+
+    <!-- Pivot rivet metallic dome gradient -->
+    <radialGradient id="riv-g-lk-light" cx="190.84" cy="61.13" r="7.29" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#FAFDFE"/>
+      <stop offset="18.3%" stop-color="#F4F9FA"/>
+      <stop offset="36.7%" stop-color="#E8F0F3"/>
+      <stop offset="55.0%" stop-color="#E2ECEF"/>
+      <stop offset="70.0%" stop-color="#D3E0E4"/>
+      <stop offset="85.0%" stop-color="#B8C9CE"/>
+      <stop offset="100.0%" stop-color="#A9BDC3"/>
+    </radialGradient>
+    
+  </defs>
+  <g transform="translate(20, 14) scale(0.75)">
+    
+      <!-- 1. BLADE (UNDERNEATH — enters cleanly into the handle scales!) -->
+      <g clip-path="url(#clip-b-lk-light)">
+        <path d="M 30.49 94.54 L 121.79 70.16 C 148.93 63.25, 170.53 58.82, 186.19 55.41 C 204.71 51.10, 215.69 45.77, 221.96 34.70 A 4.25 4.25 0 0 1 229.34 38.88 C 224.14 55.68, 210.87 63.92, 192.07 69.14 C 176.66 73.41, 162.98 76.48, 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55 L 26.66 101.31 A 5.50 5.50 0 0 1 30.49 94.54 Z" fill="url(#bg-len-lk-light)"/>
+        <path d="M 30.49 94.54 L 121.79 70.16 C 148.93 63.25, 170.53 58.82, 186.19 55.41 C 204.71 51.10, 215.69 45.77, 221.96 34.70 A 4.25 4.25 0 0 1 229.34 38.88 C 224.14 55.68, 210.87 63.92, 192.07 69.14 C 176.66 73.41, 162.98 76.48, 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55 L 26.66 101.31 A 5.50 5.50 0 0 1 30.49 94.54 Z" fill="url(#bg-cross-lk-light)"/>
+        <path d="M 29.65 104.63 L 112.53 81.65 C 131.80 76.30, 143.09 72.13, 162.42 66.98 L 164.02 72.76 C 140.90 79.18, 134.55 93.70, 115.27 99.05 L 34.33 121.50 Z" fill="#051114" fill-opacity="0.2" filter="url(#fb-hollow-lk-light)"/>
+        <path d="M 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55" fill="none" stroke="#62949C" stroke-width="3.0" stroke-opacity="0.54" stroke-linecap="round" transform="translate(-0.4, -1.1)" filter="url(#fb-edge-lk-light)"/>
+        <path d="M 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55" fill="none" stroke="#62949C" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round" transform="translate(-0.3, -0.7)" filter="url(#fb-rim-tight-lk-light)"/>
+        <path d="M 30.49 94.54 L 121.79 70.16 C 148.93 63.25, 170.53 58.82, 186.19 55.41" fill="none" stroke="#508088" stroke-width="1.9" stroke-opacity="0.64" stroke-linecap="round" filter="url(#fb-rim-tight-lk-light)"/>
+        <path d="M 199.95 52.63 C 204.71 51.10, 215.69 45.77, 221.96 34.70" fill="none" stroke="#508088" stroke-width="1.6" stroke-opacity="0.55" stroke-linecap="round" filter="url(#fb-rim-tight-lk-light)"/>
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z" fill="#031519" fill-opacity="0.46" transform="translate(-2.0, 2.0)" filter="url(#fb-ao-lk-light)"/>
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z" fill="#031519" fill-opacity="0.30" transform="translate(2.5, 2.0)" filter="url(#fb-ao-lk-light)"/>
+      </g>
+
+      <!-- 2. HANDLE / SCALES (ON TOP — CONCENTRIC CURVED 3D VOLUME, SMOOTH BUTT FADE!) -->
+      <g clip-path="url(#clip-h-lk-light)">
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z" fill="url(#hg-main-lk-light)"/>
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z" fill="url(#hg-vol-lk-light)"/>
+        <!-- Soft outer molded 3D bevel wrapping seamlessly around rounded butt -->
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 60.87 213.61" fill="none" stroke="#052F33" stroke-width="9.0" stroke-opacity="0.50" stroke-linecap="round" filter="url(#fb-bevel-lk-light)"/>
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 60.87 213.61" fill="none" stroke="#48DDD7" stroke-width="1.5" stroke-opacity="0.22" transform="translate(-1.8, -1.2)" filter="url(#fb-rim-tight-lk-light)"/>
+        <!-- Luminous inner concave cyan specular bloom (fades smoothly to 0% into butt!) -->
+        <path d="M 60.87 213.61 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61" fill="none" stroke="url(#hg-rim-w-lk-light)" stroke-width="7.8" stroke-linecap="round" filter="url(#fb-rim-wide-lk-light)"/>
+        <path d="M 60.87 213.61 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61" fill="none" stroke="url(#hg-rim-t-lk-light)" stroke-width="2.0" stroke-linecap="round" filter="url(#fb-rim-tight-lk-light)"/>
+      </g>
+
+      <!-- 3. MACHINED PIVOT RIVET (ON TOP OF THE HANDLE PIVOT HEAD!) -->
+      <circle cx="192.94" cy="63.73" r="6.40" fill="#062A2E" fill-opacity="0.55" filter="url(#fb-rim-tight-lk-light)"/>
+      <circle cx="192.34" cy="62.63" r="5.40" fill="url(#riv-g-lk-light)" stroke="#083438" stroke-opacity="0.55" stroke-width="0.9"/>
+  </g>
+  <line x1="252" y1="34" x2="252" y2="186" stroke="#122D31" stroke-opacity="0.32" stroke-width="2"/>
+  <text x="292" y="122" fill="#0E1418" font-family="Nunito, 'URW Gothic', 'Segoe UI', system-ui, sans-serif" font-size="112" font-weight="700" letter-spacing="-2">occam</text>
+  <text x="298" y="168" fill="#485C63" font-family="Nunito, 'Lato', 'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="600" letter-spacing="10">OCCAM&#39;S RAZER</text>
+</svg>

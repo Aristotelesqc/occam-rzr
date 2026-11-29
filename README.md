@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="docs/banner-light.png">
+  <img src="docs/banner.png" alt="Occam, Occam's Razer: your Razer gear, minus the bloat." width="100%">
+</picture>
+
 # Occam
 
 *Occam's Razer: the simplest way to set up your Razer gear.*

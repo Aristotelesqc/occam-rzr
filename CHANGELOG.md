@@ -3,6 +3,13 @@
 ## [Unreleased]
 
 ### Changed
+- **Occam has its own artwork.** The Secretarybird bird is gone: the app icon, the tray icon, the
+  installer, the editor's favicon, the website and the README banner now show Occam's mark, a
+  straight razor with a metal blade and a turquoise handle. The website moves from orange to the
+  same turquoise. The tray icon keeps its colours: a light blade on a dark taskbar, a dark blade
+  on a light one. The vector masters live in `assets/brand`. Checked every icon size (16 to
+  256 px) and both tray icons on dark and light backgrounds, and both banners; not yet checked in
+  a real taskbar or in the installer.
 - **Secretarybird is now Occam.** The fork becomes its own project, with Secretarybird as its
   engine (credited in the README and NOTICE). You see **Occam** in the tray, the popups and the
   editor; the executables are `occam-rzr.exe` and `occam-rzr-tray.exe`, and the settings folder
