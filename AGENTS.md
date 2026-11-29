@@ -46,6 +46,29 @@ stable and fast, and measure size, memory and startup when a change can affect t
 Toolchain on Windows (PowerShell): `$env:Path = "$env:USERPROFILE\.cargo\bin;$env:Path"`, then
 `cargo build --release`.
 
+## A packaged host hides what you change
+An agent running inside a packaged (MSIX) app, such as Claude Desktop, passes the package
+context to every shell and program it starts. Windows then redirects their writes to:
+- **`%APPDATA%`:** into the package's own folder (for Claude Desktop,
+  `%LOCALAPPDATA%\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Roaming\`);
+- **`HKCU\Software`, the `Run` key included:** into the package's private registry.
+
+Reads from inside see both views merged, so a write looks applied when the rest of Windows never
+sees it. Seen on the owner's PC on 2026-11-29:
+- the move to `%APPDATA%\occam-rzr` and the `Occam` Run value done from a session existed only in
+  the package copy;
+- Occam never started with Windows, and the tray Windows started had no profiles.
+
+So, from such a host:
+- **Don't report a change** to Occam's settings, the Run key or `debloat` registry entries as
+  applied, and don't take a read as proof. Give the owner the command to run in their own
+  terminal, and have them confirm.
+- **A tray started from the session** reads and writes the package copy. Ask the owner to start
+  it.
+- **Not affected:** files outside AppData (`C:\GitHub`, OneDrive), the service manager (the
+  `debloat` service changes), HID requests to devices, and GitHub.
+- **Never work around** a block on starting processes outside the package.
+
 ## Code and repo
 - **English:** code, comments, identifiers, file and branch names, commit messages and the
   CHANGELOG.
