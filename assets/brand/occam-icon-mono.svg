@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="sq-bg-ic-mono-3d" cx="30%" cy="22%" r="90%">
+      <stop offset="0.0%" stop-color="#262F35"/>
+      <stop offset="11.0%" stop-color="#242D33"/>
+      <stop offset="22.0%" stop-color="#20282D"/>
+      <stop offset="33.0%" stop-color="#1B2126"/>
+      <stop offset="44.0%" stop-color="#171C20"/>
+      <stop offset="55.0%" stop-color="#151A1E"/>
+      <stop offset="64.0%" stop-color="#14191D"/>
+      <stop offset="73.0%" stop-color="#11161A"/>
+      <stop offset="82.0%" stop-color="#0F1316"/>
+      <stop offset="91.0%" stop-color="#0C1013"/>
+      <stop offset="100.0%" stop-color="#0B0F12"/>
+    </radialGradient>
+    <linearGradient id="sq-bd-ic-mono-3d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#8C99A2" stop-opacity="0.550"/>
+      <stop offset="33.3%" stop-color="#727E87" stop-opacity="0.576"/>
+      <stop offset="66.7%" stop-color="#434D53" stop-opacity="0.624"/>
+      <stop offset="100.0%" stop-color="#293238" stop-opacity="0.650"/>
+    </linearGradient>
+    <clipPath id="clip-b-ic-mono-3d"><path d="M 30.49 94.54 L 121.79 70.16 C 148.93 63.25, 170.53 58.82, 186.19 55.41 C 204.71 51.10, 215.69 45.77, 221.96 34.70 A 4.25 4.25 0 0 1 229.34 38.88 C 224.14 55.68, 210.87 63.92, 192.07 69.14 C 176.66 73.41, 162.98 76.48, 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55 L 26.66 101.31 A 5.50 5.50 0 0 1 30.49 94.54 Z"/></clipPath>
+    <clipPath id="clip-h-ic-mono-3d"><path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z"/></clipPath>
+
+    <filter id="fb-drop-ic-mono-3d" filterUnits="userSpaceOnUse" x="-30" y="-30" width="316" height="316">
+      <feGaussianBlur stdDeviation="6.0"/>
+    </filter>
+    <filter id="fb-ao-ic-mono-3d" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <filter id="fb-hollow-ic-mono-3d" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="3.4"/>
+    </filter>
+    <filter id="fb-rim-wide-ic-mono-3d" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="5.2"/>
+    </filter>
+    <filter id="fb-rim-tight-ic-mono-3d" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="1.3"/>
+    </filter>
+    <filter id="fb-bevel-ic-mono-3d" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="4.4"/>
+    </filter>
+    <filter id="fb-edge-ic-mono-3d" filterUnits="userSpaceOnUse" x="-20" y="-20" width="296" height="296">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+
+    <!-- Blade smoothstep metallic gradients -->
+    <linearGradient id="bg-len-ic-mono-3d" x1="28.7" y1="116.3" x2="229.6" y2="39.8" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#D4DEE3"/>
+      <stop offset="6.2%" stop-color="#D8E1E6"/>
+      <stop offset="12.5%" stop-color="#E0E8EC"/>
+      <stop offset="18.8%" stop-color="#E8EEF1"/>
+      <stop offset="25.0%" stop-color="#ECF1F4"/>
+      <stop offset="33.2%" stop-color="#EEF3F6"/>
+      <stop offset="41.5%" stop-color="#F3F7F9"/>
+      <stop offset="49.8%" stop-color="#F8FBFC"/>
+      <stop offset="58.0%" stop-color="#FAFDFE"/>
+      <stop offset="64.0%" stop-color="#F5F9FB"/>
+      <stop offset="70.0%" stop-color="#EAF0F3"/>
+      <stop offset="76.0%" stop-color="#DFE7EB"/>
+      <stop offset="82.0%" stop-color="#DAE3E8"/>
+      <stop offset="86.5%" stop-color="#D6E0E5"/>
+      <stop offset="91.0%" stop-color="#CED8DE"/>
+      <stop offset="95.5%" stop-color="#C6D0D6"/>
+      <stop offset="100.0%" stop-color="#C2CDD3"/>
+    </linearGradient>
+    <linearGradient id="bg-cross-ic-mono-3d" x1="71.3" y1="82.7" x2="83.1" y2="125.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#FFFFFF" stop-opacity="0.340"/>
+      <stop offset="4.5%" stop-color="#F8FAFB" stop-opacity="0.296"/>
+      <stop offset="9.0%" stop-color="#EAEFF2" stop-opacity="0.200"/>
+      <stop offset="13.5%" stop-color="#DBE4E9" stop-opacity="0.104"/>
+      <stop offset="18.0%" stop-color="#D4DFE5" stop-opacity="0.060"/>
+      <stop offset="26.0%" stop-color="#C8D3D9" stop-opacity="0.076"/>
+      <stop offset="34.0%" stop-color="#ACB9C0" stop-opacity="0.110"/>
+      <stop offset="42.0%" stop-color="#919FA7" stop-opacity="0.144"/>
+      <stop offset="50.0%" stop-color="#85939B" stop-opacity="0.160"/>
+      <stop offset="59.0%" stop-color="#98A4AB" stop-opacity="0.201"/>
+      <stop offset="68.0%" stop-color="#C2C9CD" stop-opacity="0.290"/>
+      <stop offset="77.0%" stop-color="#ECEEEF" stop-opacity="0.379"/>
+      <stop offset="86.0%" stop-color="#FFFFFF" stop-opacity="0.420"/>
+      <stop offset="89.5%" stop-color="#E8EBEC" stop-opacity="0.392"/>
+      <stop offset="93.0%" stop-color="#B6BEC2" stop-opacity="0.330"/>
+      <stop offset="96.5%" stop-color="#859098" stop-opacity="0.268"/>
+      <stop offset="100.0%" stop-color="#6E7C85" stop-opacity="0.240"/>
+    </linearGradient>
+
+    <!-- Handle longitudinal + CURVE-FOLLOWING concentric radial volume gradients -->
+    <linearGradient id="hg-main-ic-mono-3d" x1="198.0" y1="49.2" x2="68.3" y2="222.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#BAC5CC"/>
+      <stop offset="9.0%" stop-color="#B4BFC7"/>
+      <stop offset="18.0%" stop-color="#A6B2BA"/>
+      <stop offset="27.0%" stop-color="#99A6AE"/>
+      <stop offset="36.0%" stop-color="#93A0A9"/>
+      <stop offset="45.0%" stop-color="#8D9AA3"/>
+      <stop offset="54.0%" stop-color="#808D96"/>
+      <stop offset="63.0%" stop-color="#738089"/>
+      <stop offset="72.0%" stop-color="#6D7A83"/>
+      <stop offset="79.0%" stop-color="#68757E"/>
+      <stop offset="86.0%" stop-color="#5E6A73"/>
+      <stop offset="93.0%" stop-color="#546068"/>
+      <stop offset="100.0%" stop-color="#4F5B63"/>
+    </linearGradient>
+    <radialGradient id="hg-vol-ic-mono-3d" cx="-22.82" cy="8.42" r="241.42" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#EFF4F7" stop-opacity="0.140"/>
+      <stop offset="27.9%" stop-color="#EFF4F7" stop-opacity="0.145"/>
+      <stop offset="55.8%" stop-color="#EFF4F7" stop-opacity="0.155"/>
+      <stop offset="83.8%" stop-color="#EFF4F7" stop-opacity="0.160"/>
+      <stop offset="84.6%" stop-color="#E4EBEF" stop-opacity="0.129"/>
+      <stop offset="85.4%" stop-color="#D0D9DF" stop-opacity="0.071"/>
+      <stop offset="86.2%" stop-color="#C5D0D7" stop-opacity="0.040"/>
+      <stop offset="88.0%" stop-color="#AEBAC1" stop-opacity="0.030"/>
+      <stop offset="89.8%" stop-color="#849099" stop-opacity="0.010"/>
+      <stop offset="91.5%" stop-color="#6D7A83" stop-opacity="0.000"/>
+      <stop offset="93.3%" stop-color="#5B676F" stop-opacity="0.036"/>
+      <stop offset="95.0%" stop-color="#38424A" stop-opacity="0.104"/>
+      <stop offset="96.7%" stop-color="#262F36" stop-opacity="0.140"/>
+      <stop offset="97.8%" stop-color="#242C33" stop-opacity="0.213"/>
+      <stop offset="98.9%" stop-color="#1F272D" stop-opacity="0.347"/>
+      <stop offset="100.0%" stop-color="#1D242A" stop-opacity="0.420"/>
+    </radialGradient>
+    <linearGradient id="hg-rim-w-ic-mono-3d" x1="198.0" y1="49.2" x2="68.3" y2="222.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#C5D0D7" stop-opacity="0.160"/>
+      <stop offset="7.3%" stop-color="#D1DAE0" stop-opacity="0.310"/>
+      <stop offset="14.7%" stop-color="#E6EDF1" stop-opacity="0.590"/>
+      <stop offset="22.0%" stop-color="#F2F7FA" stop-opacity="0.740"/>
+      <stop offset="37.3%" stop-color="#EEF4F7" stop-opacity="0.709"/>
+      <stop offset="52.7%" stop-color="#E8EFF3" stop-opacity="0.651"/>
+      <stop offset="68.0%" stop-color="#E4ECF0" stop-opacity="0.620"/>
+      <stop offset="74.7%" stop-color="#D9E2E7" stop-opacity="0.506"/>
+      <stop offset="81.3%" stop-color="#C3CED5" stop-opacity="0.294"/>
+      <stop offset="88.0%" stop-color="#B8C4CC" stop-opacity="0.180"/>
+      <stop offset="92.0%" stop-color="#A8B5BD" stop-opacity="0.133"/>
+      <stop offset="96.0%" stop-color="#8C98A1" stop-opacity="0.047"/>
+      <stop offset="100.0%" stop-color="#7C8992" stop-opacity="0.000"/>
+    </linearGradient>
+    <linearGradient id="hg-rim-t-ic-mono-3d" x1="198.0" y1="49.2" x2="68.3" y2="222.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#E4ECF0" stop-opacity="0.220"/>
+      <stop offset="6.7%" stop-color="#E9F0F3" stop-opacity="0.376"/>
+      <stop offset="13.3%" stop-color="#F3F7F9" stop-opacity="0.664"/>
+      <stop offset="20.0%" stop-color="#F8FBFC" stop-opacity="0.820"/>
+      <stop offset="35.3%" stop-color="#F5F9FA" stop-opacity="0.779"/>
+      <stop offset="50.7%" stop-color="#EFF4F7" stop-opacity="0.701"/>
+      <stop offset="66.0%" stop-color="#ECF2F5" stop-opacity="0.660"/>
+      <stop offset="73.3%" stop-color="#E3EAEE" stop-opacity="0.536"/>
+      <stop offset="80.7%" stop-color="#D1DBE1" stop-opacity="0.304"/>
+      <stop offset="88.0%" stop-color="#C8D3DA" stop-opacity="0.180"/>
+      <stop offset="92.0%" stop-color="#B7C2CA" stop-opacity="0.133"/>
+      <stop offset="96.0%" stop-color="#96A3AB" stop-opacity="0.047"/>
+      <stop offset="100.0%" stop-color="#85929B" stop-opacity="0.000"/>
+    </linearGradient>
+
+    <!-- Pivot rivet metallic dome gradient -->
+    <radialGradient id="riv-g-ic-mono-3d" cx="190.84" cy="61.13" r="7.29" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0%" stop-color="#FFFFFF"/>
+      <stop offset="17.3%" stop-color="#F8FAFB"/>
+      <stop offset="34.7%" stop-color="#EBEFF2"/>
+      <stop offset="52.0%" stop-color="#E4EAEE"/>
+      <stop offset="68.0%" stop-color="#D1D8DD"/>
+      <stop offset="84.0%" stop-color="#ADB8BF"/>
+      <stop offset="100.0%" stop-color="#9AA6AE"/>
+    </radialGradient>
+    
+  </defs>
+  <rect x="6" y="6" width="244" height="244" rx="56" fill="url(#sq-bg-ic-mono-3d)"/>
+  <rect x="6" y="6" width="244" height="244" rx="56" fill="none" stroke="url(#sq-bd-ic-mono-3d)" stroke-width="3.5"/>
+  <g transform="translate(24, 24) scale(0.81)">
+    
+      <!-- Global soft Gaussian drop shadow -->
+      <g opacity="0.48" transform="translate(3.2, 6.2)" filter="url(#fb-drop-ic-mono-3d)">
+        <path d="M 30.49 94.54 L 121.79 70.16 C 148.93 63.25, 170.53 58.82, 186.19 55.41 C 204.71 51.10, 215.69 45.77, 221.96 34.70 A 4.25 4.25 0 0 1 229.34 38.88 C 224.14 55.68, 210.87 63.92, 192.07 69.14 C 176.66 73.41, 162.98 76.48, 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55 L 26.66 101.31 A 5.50 5.50 0 0 1 30.49 94.54 Z" fill="#000000"/>
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z" fill="#000000"/>
+      </g>
+      <!-- 1. BLADE (UNDERNEATH — enters cleanly into the handle scales!) -->
+      <g clip-path="url(#clip-b-ic-mono-3d)">
+        <path d="M 30.49 94.54 L 121.79 70.16 C 148.93 63.25, 170.53 58.82, 186.19 55.41 C 204.71 51.10, 215.69 45.77, 221.96 34.70 A 4.25 4.25 0 0 1 229.34 38.88 C 224.14 55.68, 210.87 63.92, 192.07 69.14 C 176.66 73.41, 162.98 76.48, 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55 L 26.66 101.31 A 5.50 5.50 0 0 1 30.49 94.54 Z" fill="url(#bg-len-ic-mono-3d)"/>
+        <path d="M 30.49 94.54 L 121.79 70.16 C 148.93 63.25, 170.53 58.82, 186.19 55.41 C 204.71 51.10, 215.69 45.77, 221.96 34.70 A 4.25 4.25 0 0 1 229.34 38.88 C 224.14 55.68, 210.87 63.92, 192.07 69.14 C 176.66 73.41, 162.98 76.48, 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55 L 26.66 101.31 A 5.50 5.50 0 0 1 30.49 94.54 Z" fill="url(#bg-cross-ic-mono-3d)"/>
+        <path d="M 29.65 104.63 L 112.53 81.65 C 131.80 76.30, 143.09 72.13, 162.42 66.98 L 164.02 72.76 C 140.90 79.18, 134.55 93.70, 115.27 99.05 L 34.33 121.50 Z" fill="#5E6B73" fill-opacity="0.15" filter="url(#fb-hollow-ic-mono-3d)"/>
+        <path d="M 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-opacity="0.54" stroke-linecap="round" transform="translate(-0.4, -1.1)" filter="url(#fb-edge-ic-mono-3d)"/>
+        <path d="M 151.41 79.68 C 134.07 84.50, 134.97 110.19, 117.62 115.00 L 52.58 133.04 A 16.50 16.50 0 0 1 32.27 121.55" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round" transform="translate(-0.3, -0.7)" filter="url(#fb-rim-tight-ic-mono-3d)"/>
+        <path d="M 30.49 94.54 L 121.79 70.16 C 148.93 63.25, 170.53 58.82, 186.19 55.41" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-opacity="0.64" stroke-linecap="round" filter="url(#fb-rim-tight-ic-mono-3d)"/>
+        <path d="M 199.95 52.63 C 204.71 51.10, 215.69 45.77, 221.96 34.70" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.55" stroke-linecap="round" filter="url(#fb-rim-tight-ic-mono-3d)"/>
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z" fill="#050B0E" fill-opacity="0.58" transform="translate(-2.0, 2.0)" filter="url(#fb-ao-ic-mono-3d)"/>
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z" fill="#050B0E" fill-opacity="0.38" transform="translate(2.5, 2.0)" filter="url(#fb-ao-ic-mono-3d)"/>
+      </g>
+
+      <!-- 2. HANDLE / SCALES (ON TOP — CONCENTRIC CURVED 3D VOLUME, SMOOTH BUTT FADE!) -->
+      <g clip-path="url(#clip-h-ic-mono-3d)">
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z" fill="url(#hg-main-ic-mono-3d)"/>
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61 Z" fill="url(#hg-vol-ic-mono-3d)"/>
+        <!-- Soft outer molded 3D bevel wrapping seamlessly around rounded butt -->
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 60.87 213.61" fill="none" stroke="#20282E" stroke-width="9.0" stroke-opacity="0.50" stroke-linecap="round" filter="url(#fb-bevel-ic-mono-3d)"/>
+        <path d="M 179.98 58.61 A 13.00 13.00 0 0 1 204.71 66.64 C 182.46 135.12, 150.47 187.71, 84.54 221.30 A 17.60 17.60 0 0 1 60.87 213.61" fill="none" stroke="#D8E1E6" stroke-width="1.5" stroke-opacity="0.22" transform="translate(-1.8, -1.2)" filter="url(#fb-rim-tight-ic-mono-3d)"/>
+        <!-- Luminous inner concave cyan specular bloom (fades smoothly to 0% into butt!) -->
+        <path d="M 60.87 213.61 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61" fill="none" stroke="url(#hg-rim-w-ic-mono-3d)" stroke-width="7.8" stroke-linecap="round" filter="url(#fb-rim-wide-ic-mono-3d)"/>
+        <path d="M 60.87 213.61 A 17.60 17.60 0 0 1 68.56 189.94 C 127.37 159.98, 160.20 119.48, 179.98 58.61" fill="none" stroke="url(#hg-rim-t-ic-mono-3d)" stroke-width="2.0" stroke-linecap="round" filter="url(#fb-rim-tight-ic-mono-3d)"/>
+      </g>
+
+      <!-- 3. MACHINED PIVOT RIVET (ON TOP OF THE HANDLE PIVOT HEAD!) -->
+      <circle cx="192.94" cy="63.73" r="6.40" fill="#222A30" fill-opacity="0.55" filter="url(#fb-rim-tight-ic-mono-3d)"/>
+      <circle cx="192.34" cy="62.63" r="5.40" fill="url(#riv-g-ic-mono-3d)" stroke="#2A333A" stroke-opacity="0.55" stroke-width="0.9"/>
+  </g>
+</svg>

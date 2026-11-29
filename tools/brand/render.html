@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Occam missing sizes</title>
+<!-- Renders the icon sizes the brand export doesn't ship, from the SVG masters in assets/brand.
+     tools/import-brand.ps1 opens this page in headless Edge and reads the JSON in #out
+     (name to base64 bytes). -->
+</head>
+<body>
+<pre id="out"></pre>
+<script>
+const brand = '../../assets/brand/';
+const jobs = [
+  // App icon: 20 and 40 px, which Windows uses at 125 % scaling.
+  ...[20, 40].map(n => ({ name: `occam/${n}.png`, src: brand + 'occam-icon-dark.svg', n })),
+  // Tray glyphs: the export has 16, 24 and 32 px; the tray also asks for these.
+  ...[20, 28, 36, 40, 48, 64].flatMap(n => [
+    { name: `tray-on-dark/${n}.png`, src: brand + 'occam-mark-flat-dark.svg', n },
+    { name: `tray-on-light/${n}.png`, src: brand + 'occam-mark-flat-light.svg', n },
+  ]),
+  // Website logo, 224 px WebP.
+  { name: 'site/logo.webp', src: '../../assets/logo.png', n: 224, type: 'image/webp' },
+];
+const load = src => new Promise((ok, fail) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => fail(src); i.src = src; });
+(async () => {
+  const out = {};
+  for (const j of jobs) {
+    const c = document.createElement('canvas'); c.width = j.n; c.height = j.n;
+    const x = c.getContext('2d');
+    x.imageSmoothingQuality = 'high';
+    x.drawImage(await load(j.src), 0, 0, j.n, j.n);
+    out[j.name] = c.toDataURL(j.type || 'image/png', .92).split(',')[1];
+  }
+  document.getElementById('out').textContent = JSON.stringify(out);
+})().catch(e => { document.getElementById('out').textContent = 'ERROR ' + e; });
+</script>
+</body>
+</html>
